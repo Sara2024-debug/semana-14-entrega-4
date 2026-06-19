@@ -1,0 +1,43 @@
+{
+  "visitantes": [
+    {
+      "id": "VIS-001",
+      "nombre": "Ana Martinez",
+      "correo": "ana.martinez@example.com",
+      "telefono": "3001234567",
+      "interes": "Productos agricolas",
+      "comentario": "Deseo recibir informacion sobre el catalogo de productos.",
+      "fecha": "2026-05-01T09:00:00.000Z"
+    },
+    {
+      "id": "VIS-003",
+      "nombre": "Mariana Ruiz",
+      "correo": "mariana.ruiz@example.com",
+      "telefono": "3202223344",
+      "interes": "Voluntariado",
+      "comentario": "Quiero apoyar la feria rural digital.",
+      "fecha": "2026-05-03T14:15:00.000Z"
+    },
+    {
+      "id": "zY2CtU1H2V0",
+      "nombre": "Sara Nikol",
+      "correo": "saravillada560@gmail.com",
+      "telefono": "3113249515",
+      "interes": "Productos agricolas",
+      "comentario": "Hola spy sara",
+      "fecha": "2026-06-19T03:04:34.178Z"
+    }
+  ],
+  "bugs": [
+    {
+      "id": "BUG-DEMO-001",
+      "titulo": "Ejemplo: campo telefono permite datos incompletos",
+      "area": "Validacion",
+      "prioridad": "Alta",
+      "estado": "Pendiente",
+      "descripcion": "Este es un ejemplo de registro de bug. El estudiante debe reemplazarlo por sus propios hallazgos.",
+      "evidencia": "evidencias/antes/telefono-incompleto.png"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
